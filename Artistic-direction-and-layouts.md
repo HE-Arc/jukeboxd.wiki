@@ -16,10 +16,12 @@
 
 --- 
 
-# Logos : 
-<img width="1522" height="984" alt="Color bloc" src="https://github.com/user-attachments/assets/e52a5593-8a8f-4dae-a69b-ed39410324d4" />
-<img width="1444" height="572" alt="Color icon" src="https://github.com/user-attachments/assets/c2356e20-1d3a-4440-8668-99f154aa7a42" />
-<img width="3742" height="572" alt="Color line" src="https://github.com/user-attachments/assets/03f39580-5f14-4045-ac2e-f07b27610a39" />
-<img width="1522" height="984" alt="Color white bloc" src="https://github.com/user-attachments/assets/489cf3cb-3108-477a-bb58-c4680bf800f9" />
-<img width="3742" height="572" alt="Color white line" src="https://github.com/user-attachments/assets/59895579-1029-4bf6-a3a7-8cbc9e8faaa6" />
+# Logos :
+<img width="361" height="143" alt="Color icon" src="https://github.com/user-attachments/assets/c2356e20-1d3a-4440-8668-99f154aa7a42" />
+ 
+
+<img width="190" height="123" alt="Color bloc" src="https://github.com/user-attachments/assets/e52a5593-8a8f-4dae-a69b-ed39410324d4" />
+<img width="400" height="61" alt="Color line" src="https://github.com/user-attachments/assets/03f39580-5f14-4045-ac2e-f07b27610a39" />
+<img width="190" height="123" alt="Color white bloc" src="https://github.com/user-attachments/assets/489cf3cb-3108-477a-bb58-c4680bf800f9" />
+<img width="400" height="61" alt="Color white line" src="https://github.com/user-attachments/assets/59895579-1029-4bf6-a3a7-8cbc9e8faaa6" />
 
