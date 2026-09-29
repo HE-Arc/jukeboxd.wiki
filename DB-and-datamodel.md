@@ -1,5 +1,7 @@
 # MCD 
-`@startuml
+
+```plantuml
+@startuml
 
 entity "Utilisateur" as user {
   * id_utilisateur : INT <<PK>>
@@ -36,7 +38,8 @@ artiste "1" -- "1..*" album : "A composé"
 user "1" -- "0..*" interaction : "Évalue / Écoute"
 album "1" -- "0..*" interaction : "Est évalué par"
 
-@enduml`
+@enduml
+```
 
 <img width="657" height="635" alt="image" src="https://github.com/user-attachments/assets/47637ec5-044c-4748-80d3-bad130892194" />
 
@@ -44,7 +47,8 @@ album "1" -- "0..*" interaction : "Est évalué par"
 
 # MLD 
 
-`@startuml
+```plantuml
+@startuml
 hide circle
 skinparam linetype ortho
 skinparam roundcorner 5
@@ -89,7 +93,8 @@ artiste ||--o{ album : "id_spotify_artiste"
 user ||--o{ interaction : "id_utilisateur"
 album ||--o{ interaction : "id_spotify_album"
 
-@enduml`
+@enduml
+```
 
 <img width="640" height="565" alt="image" src="https://github.com/user-attachments/assets/034ce58e-8aca-4491-a4c5-81d49289f12f" />
 
