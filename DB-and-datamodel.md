@@ -49,14 +49,6 @@ album "1" -- "0..*" interaction : "Est évalué par"
 
 ```plantuml
 @startuml
-hide circle
-skinparam linetype ortho
-skinparam roundcorner 5
-skinparam class {
-    BackgroundColor White
-    ArrowColor #2C3E50
-    BorderColor #2C3E50
-}
 
 entity "Utilisateur" as user {
   * id_utilisateur : INT <<PK>>
@@ -95,6 +87,6 @@ album ||--o{ interaction : "id_spotify_album"
 
 @enduml
 ```
+<img width="647" height="636" alt="image" src="https://github.com/user-attachments/assets/065078d9-f25e-4957-8fa3-3e93a982f074" />
 
-<img width="640" height="565" alt="image" src="https://github.com/user-attachments/assets/034ce58e-8aca-4491-a4c5-81d49289f12f" />
 
