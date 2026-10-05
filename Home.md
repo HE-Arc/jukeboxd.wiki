@@ -1,4 +1,4 @@
-Sommaire :
+# Sommaire :
 
 [Cahier des charges](https://github.com/HE-Arc/jukeboxd/wiki/Cahier-des-charges)
 
